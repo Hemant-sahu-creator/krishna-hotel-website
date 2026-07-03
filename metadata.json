@@ -1,0 +1,6 @@
+{
+  "name": "Krishna Hotel & Restaurant",
+  "description": "Official website of Krishna Hotel & Krishna Restaurant & Fast Food - the best family, pure veg restaurant, cakes, bakery, and party hall in Khimlasa, Madhya Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
