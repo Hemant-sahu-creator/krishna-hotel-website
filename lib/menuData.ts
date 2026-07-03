@@ -250,7 +250,7 @@ export const galleryItems = [
   {
     title: 'Deluxe Celebration Hall',
     description: 'Our beautifully decorated, air-conditioned seating area with plush blue sofas and balloon setups, perfect for family dining, birthday celebrations, and small get-togethers.',
-    image: '/seat_Image.jpeg',
+    image: '/Delux_hall_Image.png',
     category: 'Ambiance'
   },
   {
@@ -282,6 +282,18 @@ export const galleryItems = [
     description: 'In-house freshly baked chocolate and doll cakes designed beautifully, pre-ordered 1 day in advance for special celebrations.',
     image: '/Doll_Cakes_Image.png',
     category: 'Bakery'
+  },
+  {
+    title: 'Birthday Celebration Display',
+    description: 'A beautiful birthday celebration setup featuring our cake designs and festive decor for special events.',
+    image: '/Birthday_Image.png',
+    category: 'Bakery'
+  },
+  {
+    title: 'Premium Seating Hall',
+    description: 'Comfortable decorated seating spaces ideal for family dining, birthday parties, and small gatherings.',
+    image: '/seat_hall_Image.png',
+    category: 'Ambiance'
   },
   {
     title: 'Guruji Welcome & Puja',
